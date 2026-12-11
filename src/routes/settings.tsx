@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/settings")({
-  head: () => ({ meta: [{ title: "Settings — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Settings — CarePulse Risk AI" }] }),
   component: SettingsPage,
 });
 

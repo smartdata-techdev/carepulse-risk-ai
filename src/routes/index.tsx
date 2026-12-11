@@ -17,7 +17,7 @@ function Landing() {
           <div className="h-9 w-9 rounded-xl gradient-hero flex items-center justify-center shadow-glow">
             <Activity className="h-5 w-5 text-white" strokeWidth={2.5} />
           </div>
-          <span className="font-bold text-lg">CarePulse <span className="text-primary">AI</span></span>
+          <span className="font-bold text-lg">CarePulse <span className="text-primary">Risk AI</span></span>
         </div>
         <div className="flex items-center gap-2">
           <Link to="/login" className="text-sm font-medium px-4 py-2 rounded-lg hover:bg-accent transition">Sign in</Link>
@@ -37,7 +37,7 @@ function Landing() {
             </span>
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-            CarePulse AI gives clinicians an explainable, always-on picture of every patient — so the team intervenes early, not late.
+            CarePulse Risk AI gives clinicians an explainable, always-on picture of every patient — so the team intervenes early, not late.
           </p>
           <div className="mt-8 flex items-center justify-center gap-3">
             <Link to="/dashboard" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-primary-foreground font-semibold shadow-glow hover:opacity-90 transition">

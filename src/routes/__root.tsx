@@ -43,10 +43,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "CarePulse AI — Clinical Decision Support" },
+      { title: "CarePulse Risk AI — Clinical Decision Support" },
       { name: "description", content: "Real-time AI-powered patient risk monitoring and clinical decision support platform for hospitals." },
-      { property: "og:title", content: "CarePulse AI — Clinical Decision Support" },
-      { name: "twitter:title", content: "CarePulse AI — Clinical Decision Support" },
+      { property: "og:title", content: "CarePulse Risk AI — Clinical Decision Support" },
+      { name: "twitter:title", content: "CarePulse Risk AI — Clinical Decision Support" },
       { property: "og:description", content: "Real-time AI-powered patient risk monitoring and clinical decision support platform for hospitals." },
       { name: "twitter:description", content: "Real-time AI-powered patient risk monitoring and clinical decision support platform for hospitals." },
       { name: "twitter:card", content: "summary_large_image" },

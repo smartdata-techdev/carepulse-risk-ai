@@ -10,12 +10,12 @@ import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/patients/$id")({
-  head: ({ params }) => ({ meta: [{ title: `Patient ${params.id} — CarePulse AI` }] }),
   loader: ({ params }) => {
     const patient = patients.find(p => p.id === params.id);
     if (!patient) throw notFound();
     return { patient };
   },
+  head: ({ params }) => ({ meta: [{ title: `Patient ${params.id} — CarePulse Risk AI` }] }),
   notFoundComponent: () => (
     <AppLayout><div className="text-center py-16"><h2 className="text-xl font-bold">Patient not found</h2></div></AppLayout>
   ),

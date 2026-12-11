@@ -6,7 +6,7 @@ import { AuthShell, Field } from "./login";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/register")({
-  head: () => ({ meta: [{ title: "Create account — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Create account — CarePulse Risk AI" }] }),
   component: Register,
 });
 

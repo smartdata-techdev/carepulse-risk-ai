@@ -9,7 +9,7 @@ import { users as initialUsers, type UserAccount, type UserRole } from "@/lib/mo
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/roles")({
-  head: () => ({ meta: [{ title: "Role Management — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Role Management — CarePulse Risk AI" }] }),
   component: RolesPage,
 });
 

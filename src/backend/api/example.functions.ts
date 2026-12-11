@@ -7,7 +7,7 @@ export const getHealthStatus = createServerFn({ method: "GET" }).handler(async (
   const config = getServerConfig();
   return {
     status: "ok",
-    service: "pulse-care-ai",
+    service: "carepulse-risk-ai",
     mode: config.nodeEnv,
     timestamp: new Date().toISOString(),
   };

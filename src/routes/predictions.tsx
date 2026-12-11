@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/predictions")({
-  head: () => ({ meta: [{ title: "Predictions — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Predictions — CarePulse Risk AI" }] }),
   component: Predictions,
 });
 

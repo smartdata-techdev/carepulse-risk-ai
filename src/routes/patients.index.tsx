@@ -10,7 +10,7 @@ import { patients as initialPatients, doctors, type Patient, type RiskLevel, typ
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/patients/")({
-  head: () => ({ meta: [{ title: "Patients — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Patients — CarePulse Risk AI" }] }),
   component: PatientsPage,
 });
 

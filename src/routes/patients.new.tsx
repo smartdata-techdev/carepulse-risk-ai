@@ -5,7 +5,7 @@ import { PageHeader } from "@/components/dashboard/Card";
 import { PatientForm } from "@/components/dashboard/PatientForm";
 
 export const Route = createFileRoute("/patients/new")({
-  head: () => ({ meta: [{ title: "Add Patient — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Add Patient — CarePulse Risk AI" }] }),
   component: AddPatient,
 });
 

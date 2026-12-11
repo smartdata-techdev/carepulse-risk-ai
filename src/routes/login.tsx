@@ -5,7 +5,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/login")({
-  head: () => ({ meta: [{ title: "Sign in — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Sign in — CarePulse Risk AI" }] }),
   component: Login,
 });
 
@@ -48,7 +48,7 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
           <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15 backdrop-blur-md ring-1 ring-white/20">
             <Activity className="h-6 w-6" strokeWidth={2.5} />
           </div>
-          <h1 className="mt-4 text-2xl font-bold">CarePulse AI</h1>
+          <h1 className="mt-4 text-2xl font-bold">CarePulse Risk AI</h1>
           <p className="text-sm text-white/80">Clinical Decision Support</p>
         </div>
         <div className="rounded-3xl bg-card p-7 shadow-elegant">

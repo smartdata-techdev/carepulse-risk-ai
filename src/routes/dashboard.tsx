@@ -16,7 +16,7 @@ import {
 } from "@/lib/mock-data";
 
 export const Route = createFileRoute("/dashboard")({
-  head: () => ({ meta: [{ title: "Dashboard — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Dashboard — CarePulse Risk AI" }] }),
   component: Dashboard,
 });
 

@@ -6,12 +6,12 @@ import { PatientForm, patientToForm } from "@/components/dashboard/PatientForm";
 import { patients } from "@/lib/mock-data";
 
 export const Route = createFileRoute("/patients/$id/edit")({
-  head: ({ params }) => ({ meta: [{ title: `Edit ${params.id} — CarePulse AI` }] }),
   loader: ({ params }) => {
     const patient = patients.find(p => p.id === params.id);
     if (!patient) throw notFound();
     return { patient };
   },
+  head: ({ params }) => ({ meta: [{ title: `Edit ${params.id} — CarePulse Risk AI` }] }),
   notFoundComponent: () => (
     <AppLayout><div className="text-center py-16"><h2 className="text-xl font-bold">Patient not found</h2></div></AppLayout>
   ),

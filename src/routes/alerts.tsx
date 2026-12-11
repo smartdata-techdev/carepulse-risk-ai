@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
 
 export const Route = createFileRoute("/alerts")({
-  head: () => ({ meta: [{ title: "Alerts — CarePulse AI" }] }),
+  head: () => ({ meta: [{ title: "Alerts — CarePulse Risk AI" }] }),
   component: AlertsPage,
 });
 

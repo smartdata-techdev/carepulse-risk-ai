@@ -42,7 +42,7 @@ export function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose:
             {!collapsed && (
               <div className="leading-tight">
                 <div className="font-bold text-sidebar-foreground">CarePulse</div>
-                <div className="text-[10px] uppercase tracking-wider text-muted-foreground">AI Health</div>
+                <div className="text-[10px] uppercase tracking-wider text-muted-foreground">Risk AI</div>
               </div>
             )}
           </Link>

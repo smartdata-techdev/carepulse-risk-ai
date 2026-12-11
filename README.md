@@ -1,4 +1,4 @@
-# CarePulse AI (`pulse-care-ai`)
+# CarePulse Risk AI (`carepulse-risk-ai`)
 
 Real-time AI-powered patient risk monitoring and clinical decision support platform for hospitals.
 
@@ -15,7 +15,7 @@ Real-time AI-powered patient risk monitoring and clinical decision support platf
 ## Project Structure
 
 ```text
-pulse-care-ai/
+carepulse-risk-ai/
 ├── .env.example                 # Environment variable template
 ├── package.json                 # Dependencies and scripts
 ├── vite.config.ts               # Vite + TanStack Start + Nitro configuration
